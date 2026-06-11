@@ -1,16 +1,26 @@
-# ajarat_test
+# Ajarat App - Real Estate & Housing Rentals 🏠✨
 
-A new Flutter project.
+تطبيق مودرن واحترافي لعرض العقارات وتأجير السكن، مبني بهيكلية قوية ونظيفة تضمن كفاءة الأداء وسهولة التعديل.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Architecture & Core Features (بنية التطبيق والميزات)
 
-A few resources to get you started if this is your first Flutter project:
+المشروع مبني بأسلوب Feature-First Architecture (التقسيم بحسب الميزة)، وهو الأسلوب المعتمد بالشركات الكبيرة لضمان عزل الأكواد وتنظيمها.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### الميزات الحالية بالتطبيق:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- 🔐 **Authentication (auth)**: نظام تسجيل دخول وإنشاء حساب آمن مع إدارة التوكن (SharedPreferences).
+- 🏠 **Apartment Management (apartment)**: عرض الشقق والعقارات المتاحة مع تفاصيلهAdvanced Filteringtering\*\*: فلاتر متطورة وبحث ذكي ليسهل على المستخدم تصفح العقارات.
+- ❤️ **Favorites (favorites)**: ميزة إضافة العقارات إلى المفضلة للوصول اBooking System (booking) (booking)**: نظام إدارة الحجوزات وجدولة الإيMessages (messages)(messages)**: قسم المحادثات والتواصل داخل الProfile (profile) (profile)\*\*: إدارة الملف الشخصي للمستخدم وإعداداته.
+
+---
+
+## 🛠️ Tech Stack (التقنيات الFrontend:\*Frontend:** Flutter & Dart (State Management via PBackend API:ckend API:** Laravel (RESTful API IntLocal Storage:l Storage:\*\* sqflite & shared_preferences
+
+### هيكلية المجلدات النظيفة:
+
+`text
+lib/
+├── core/ # الملفات المشتركة: API Clients, Constants, Themes, Utilities
+└── features/ # الميزات المعزولة: (auth, apartment, booking, etc.)
